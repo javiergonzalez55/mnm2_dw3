@@ -1,20 +1,3 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-
 REQUISITOS DO PROJETO:
 
 Objetivo:
@@ -28,6 +11,13 @@ A aplicação deve:
 
 3. construir e mostrar ""uma requisição POST"" que poderia ser enviada para um endpoint rest com o json dos dados informados.
 
-4. Não é necessário que o endpoint/backend exista ou seja implementado.
+## Inicialização do projeto
+
+1. Baixe e instale a versão LTS do Node.js pelo site oficial [nodejs.org](https://nodejs.org); o instalador inclui o npm.
+2. Feche e reabra o terminal e confirme a instalação executando `node --version` e `npm --version`.
+3. No terminal, acesse a pasta raiz do projeto, onde estão `package.json` e `package-lock.json`.
+4. Instale as dependências do projeto com `npm ci`; o comando utiliza as versões registradas no arquivo de bloqueio.
+5. Inicie o servidor local com `npm run dev` e acesse no navegador o endereço exibido pelo Vite. Exemplo: http://localhost:5173/
+
 
 
